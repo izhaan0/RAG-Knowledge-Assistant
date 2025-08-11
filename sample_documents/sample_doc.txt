@@ -1,0 +1,26 @@
+RAG Knowledge Assistant Documentation
+
+What is RAG?
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with text generation. It works by first retrieving relevant documents or passages from a knowledge base, then using those retrieved documents as context for generating responses.
+
+Key Components:
+1. Document Indexing: Documents are processed, chunked, and converted into vector embeddings
+2. Vector Database: Stores embeddings for fast similarity search
+3. Retrieval: Finds most relevant document chunks for a given query
+4. Generation: Uses retrieved context to generate grounded responses
+
+Benefits of RAG:
+- Reduces hallucinations by grounding responses in actual documents
+- Allows for dynamic knowledge updates without retraining
+- Provides source citations for transparency
+- Works with private document collections
+
+Technical Architecture:
+The RAG system consists of several components working together:
+- Document processor for text extraction and chunking
+- Embedding model for vector generation
+- Vector store for similarity search
+- Large Language Model for answer generation
+- Web interface for user interaction
+
+This system is designed to be modular, scalable, and easy to deploy using Docker containers.

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+streamlit
+sentence-transformers
+faiss-cpu
+openai>=1.10.0
+PyPDF2
+python-docx
+python-multipart
+pydantic
+python-dotenv
+numpy
+pandas
+tiktoken
+requests
